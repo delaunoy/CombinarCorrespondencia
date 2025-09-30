@@ -6,13 +6,23 @@
 3. [Generar Documento a partir de Selección](https://github.com/davidbuenov/CombinarCorrespondencia/tree/main/Utilidades#generar-documento-a-partir-de-selecci%C3%B3n)
 4. [Video Tutoriales](https://github.com/davidbuenov/CombinarCorrespondencia/blob/main/README.md#video-tutoriales)
 5. [Curso de Microsoft Word](../README.md#curso-de-microsoft-word)
-6. [Sobre el Autor](https://github.com/davidbuenov/CombinarCorrespondencia/blob/main/README.md#sobre-el-autor) 
+6. [Sobre el Autor](https://github.com/davidbuenov/CombinarCorrespondencia/blob/main/README.md#sobre-el-autor)
+7. [Script Easycancha - Auto selección de club](#script-easycancha---auto-selección-de-club)
  
 ## Dividir Documento en Varios
 Esta pequeña aplicación facilita mucho el trabajo cuando queremos dividir un documento en varios. Lo hace generando un archivo nuevo para cada sección. Para preparar el documento habrá que generar una sección por cada parte (desde el menú. Disposición->Saltos->Salto de Sección) y una más al final del documento.
 
 ## Generar Documento a partir de Selección
 En esta aplicación se podrá generar un nuevo documento a partir de una selección. El documento se guardará en la misma carpeta que el documento original con la extensión .sel.docx
+
+
+## Script Easycancha - Auto selección de club
+Este script de usuario (compatible con extensiones como Tampermonkey o Greasemonkey) hace clic automáticamente sobre el club "Club de Golf La Dehesa" en la página de reservas de [easycancha](https://www.easycancha.com/book/search) en cuanto el contenido esté disponible.
+
+1. Instala una extensión de *userscripts* en tu navegador (por ejemplo [Tampermonkey](https://www.tampermonkey.net/)).
+2. Crea un nuevo script y copia el contenido del archivo [`AutoClickClubGolfLaDehesa.user.js`](./AutoClickClubGolfLaDehesa.user.js).
+3. Guarda el script y asegúrate de que esté habilitado.
+4. Visita la página de reservas de easycancha; el script hará clic automáticamente en el club cuando aparezca.
 
 
 ## Donar
